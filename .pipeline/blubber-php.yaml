@@ -1,8 +1,8 @@
 # syntax = docker-registry.wikimedia.org/repos/releng/blubber/buildkit:v1.5.1
 version: v4
 variants:
-  test-php83:
-    base: docker-registry.wikimedia.org/dev/bookworm-php83:1.0.0
+  test-php85:
+    base: docker-registry.wikimedia.org/dev/bookworm-php85:1.0.1-s5
     copies: [local]
     builder:
       command: [composer, install]

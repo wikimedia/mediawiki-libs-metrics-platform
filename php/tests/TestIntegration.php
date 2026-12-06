@@ -6,7 +6,6 @@ use Wikimedia\MetricsPlatform\Integration;
 
 class TestIntegration implements Integration {
 
-	/** @var array */
 	private array $contextAttributes = [
 		'agent_client_platform' => 'mediawiki_php',
 		'agent_client_platform_family' => null,
