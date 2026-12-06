@@ -2,7 +2,7 @@
 version: v4
 variants:
   test-php83:
-    base: docker-registry.wikimedia.org/dev/bookworm-php83:1.0.0
+    base: docker-registry.wikimedia.org/dev/bookworm-php83:1.0.0-s12
     copies: [local]
     builder:
       command: [composer, install]
