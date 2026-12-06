@@ -2,5 +2,7 @@
 /composer.* export-ignore
 /phpunit.xml.dist export-ignore
 /java/ export-ignore
+/js/test/ export-ignore
 /php/tests/ export-ignore
 /swift/ export-ignore
+/tests/ export-ignore
