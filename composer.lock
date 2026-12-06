@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "87afd97f671bbfb709d4508d1a79412a",
+    "content-hash": "5ade04e9dc4760cc157771c8773800a5",
     "packages": [
         {
             "name": "justinrainbow/json-schema",
@@ -4680,7 +4680,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=8.3"
+        "php": ">=8.5"
     },
     "platform-dev": {
         "ext-json": "*"
