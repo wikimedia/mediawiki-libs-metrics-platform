@@ -15,21 +15,11 @@ class MetricsClient implements LoggerAwareInterface {
 
 	/**
 	 * The ID of the Metrics Platform base schema in the schemas/event/secondary repository.
-	 *
-	 * @var string
 	 */
-	public const BASE_SCHEMA = '/analytics/product_metrics/web/base/1.5.0';
+	public const string BASE_SCHEMA = '/analytics/product_metrics/web/base/1.5.0';
 
-	/** @var ContextController */
-	private $contextController;
+	private ContextController $contextController;
 
-	/**
-	 * @param EventSubmitter $eventSubmitter
-	 * @param Integration $integration
-	 * @param StreamConfigFactory $streamConfigFactory
-	 * @param ?LoggerInterface $logger
-	 * @param ?ContextController $contextController
-	 */
 	public function __construct(
 		private readonly EventSubmitter $eventSubmitter,
 		private readonly Integration $integration,

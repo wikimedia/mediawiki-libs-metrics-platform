@@ -8,7 +8,7 @@ class StreamConfig {
 	 * @var string[] The context attributes that the Metrics Platform Client can add to an event
 	 * @see https://wikitech.wikimedia.org/wiki/Metrics_Platform/Contextual_attributes
 	 */
-	public const CONTEXTUAL_ATTRIBUTES = [
+	public const array CONTEXTUAL_ATTRIBUTES = [
 		'agent_client_platform',
 		'agent_client_platform_family',
 		'agent_ua_string',
@@ -49,9 +49,6 @@ class StreamConfig {
 		'performer_registration_dt',
 	];
 
-	/**
-	 * @param array $streamConfig
-	 */
 	public function __construct(
 		private readonly array $streamConfig
 	) {
